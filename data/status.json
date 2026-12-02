@@ -1,32 +1,27 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "signal": {
-    "confirmed_allocation": 0.0,
-    "allocation_label": "0% Equities / 100% SGOV",
+    "confirmed_allocation": 0.33,
+    "allocation_label": "33% Equities / 67% SGOV",
     "raw_score": 1,
-    "confirmed_score": 0,
+    "confirmed_score": 1,
     "sub_signals": {
       "ema200": {
         "value": true,
-        "detail": "SPY 732.92 > EMA200 731.27"
+        "detail": "SPY 738.84 > EMA200 731.88"
       },
       "adx_di": {
         "value": false,
-        "detail": "ADX 25.1 > 25, +DI 20.8 < -DI 36.4"
+        "detail": "ADX 24.6 < 25, +DI 22.3 < -DI 34.3"
       },
       "roc126": {
         "value": false,
-        "detail": "ROC126 -2.9% < 0"
+        "detail": "ROC126 -1.5% < 0"
       }
     },
-    "days_at_confirmed": 5,
-    "days_at_pending": 1,
-    "pending_change": {
-      "pending_score": 1,
-      "pending_alloc": 0.33,
-      "days_counted": 1,
-      "days_remaining": 2
-    }
+    "days_at_confirmed": 1,
+    "days_at_pending": 0,
+    "pending_change": null
   },
   "portfolio": {
     "tickers": [
@@ -38,28 +33,28 @@
     ],
     "cash_etf": "SGOV",
     "target_alloc": {
-      "equities": 0.0,
-      "sgov": 1.0
+      "equities": 0.33,
+      "sgov": 0.67
     }
   },
   "dca": {
     "monthly_deposit": 3000,
-    "per_stock": 0.0,
-    "sgov": 3000.0
+    "per_stock": 198.0,
+    "sgov": 2010.0
   },
   "watch": [
     {
       "icon": "above",
-      "text": "SPY is 0.2% above EMA200 \u2014 buffer of $1.65"
-    },
-    {
-      "icon": "warning",
-      "text": "ADX at 25.1 (above 25), but +DI < -DI"
+      "text": "SPY is 1.0% above EMA200 \u2014 buffer of $6.96"
     },
     {
       "icon": "below",
-      "text": "6-month momentum is negative (-2.9%) \u2014 watch for turn positive"
+      "text": "ADX at 24.6 \u2014 needs 0.4 more to cross 25 threshold"
+    },
+    {
+      "icon": "below",
+      "text": "6-month momentum is negative (-1.5%) \u2014 watch for turn positive"
     }
   ],
-  "action_required": "NONE"
+  "action_required": "INCREASE_EQUITY"
 }
