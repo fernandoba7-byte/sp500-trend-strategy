@@ -8,7 +8,7 @@
     "sub_signals": {
       "ema200": {
         "value": true,
-        "detail": "SPY 739.27 > EMA200 732.18"
+        "detail": "SPY 739.18 > EMA200 732.18"
       },
       "adx_di": {
         "value": false,
@@ -45,7 +45,7 @@
   "watch": [
     {
       "icon": "above",
-      "text": "SPY is 1.0% above EMA200 \u2014 buffer of $7.09"
+      "text": "SPY is 1.0% above EMA200 \u2014 buffer of $7.00"
     },
     {
       "icon": "below",
@@ -2821,12 +2821,12 @@
     },
     {
       "date": "2026-12-03",
-      "spy_close": 739.27,
+      "spy_close": 739.18,
       "ema200": 732.18,
       "adx": 24.6,
       "plus_di": 21.3,
       "minus_di": 34.9,
-      "roc126": -1.86,
+      "roc126": -1.87,
       "raw_score": 1,
       "confirmed_alloc": 0.33
     }
