@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "signal": {
     "confirmed_allocation": 0.33,
     "allocation_label": "33% Equities / 67% SGOV",
@@ -8,24 +8,24 @@
     "sub_signals": {
       "ema200": {
         "value": false,
-        "detail": "SPY 728.08 < EMA200 732.42"
+        "detail": "SPY 721.14 < EMA200 732.61"
       },
       "adx_di": {
         "value": false,
-        "detail": "ADX 24.9 < 25, +DI 19.8 < -DI 36.3"
+        "detail": "ADX 25.6 > 25, +DI 18.8 < -DI 38.2"
       },
       "roc126": {
         "value": false,
-        "detail": "ROC126 -0.8% < 0"
+        "detail": "ROC126 -2.0% < 0"
       }
     },
-    "days_at_confirmed": 3,
-    "days_at_pending": 1,
+    "days_at_confirmed": 4,
+    "days_at_pending": 2,
     "pending_change": {
       "pending_score": 0,
       "pending_alloc": 0.0,
-      "days_counted": 1,
-      "days_remaining": 2
+      "days_counted": 2,
+      "days_remaining": 1
     }
   },
   "portfolio": {
@@ -50,15 +50,15 @@
   "watch": [
     {
       "icon": "below",
-      "text": "SPY is 0.6% below EMA200 \u2014 needs to cross above for +1 point"
+      "text": "SPY is 1.6% below EMA200 \u2014 needs to cross above for +1 point"
+    },
+    {
+      "icon": "warning",
+      "text": "ADX at 25.6 (above 25), but +DI < -DI"
     },
     {
       "icon": "below",
-      "text": "ADX at 24.9 \u2014 needs 0.1 more to cross 25 threshold"
-    },
-    {
-      "icon": "below",
-      "text": "6-month momentum is negative (-0.8%) \u2014 watch for turn positive"
+      "text": "6-month momentum is negative (-2.0%) \u2014 watch for turn positive"
     }
   ],
   "action_required": "NONE"
