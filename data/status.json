@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "signal": {
     "confirmed_allocation": 0.0,
     "allocation_label": "0% Equities / 100% SGOV",
@@ -8,18 +8,18 @@
     "sub_signals": {
       "ema200": {
         "value": false,
-        "detail": "SPY 703.50 < EMA200 733.13"
+        "detail": "SPY 705.29 < EMA200 733.24"
       },
       "adx_di": {
         "value": false,
-        "detail": "ADX 28.2 > 25, +DI 14.7 < -DI 38.6"
+        "detail": "ADX 29.5 > 25, +DI 14.0 < -DI 37.1"
       },
       "roc126": {
         "value": false,
-        "detail": "ROC126 -4.2% < 0"
+        "detail": "ROC126 -4.4% < 0"
       }
     },
-    "days_at_confirmed": 3,
+    "days_at_confirmed": 4,
     "days_at_pending": 0,
     "pending_change": null
   },
@@ -45,15 +45,15 @@
   "watch": [
     {
       "icon": "below",
-      "text": "SPY is 4.0% below EMA200 \u2014 needs to cross above for +1 point"
+      "text": "SPY is 3.8% below EMA200 \u2014 needs to cross above for +1 point"
     },
     {
       "icon": "warning",
-      "text": "ADX at 28.2 (above 25), but +DI < -DI"
+      "text": "ADX at 29.5 (above 25), but +DI < -DI"
     },
     {
       "icon": "below",
-      "text": "6-month momentum is negative (-4.2%) \u2014 watch for turn positive"
+      "text": "6-month momentum is negative (-4.4%) \u2014 watch for turn positive"
     }
   ],
   "action_required": "NONE"
