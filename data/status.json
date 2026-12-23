@@ -1,32 +1,27 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "signal": {
     "confirmed_allocation": 0.0,
     "allocation_label": "0% Equities / 100% SGOV",
-    "raw_score": 1,
+    "raw_score": 0,
     "confirmed_score": 0,
     "sub_signals": {
       "ema200": {
         "value": false,
-        "detail": "SPY 731.48 < EMA200 731.88"
+        "detail": "SPY nan < EMA200 nan"
       },
       "adx_di": {
         "value": false,
-        "detail": "ADX 29.3 > 25, +DI 27.1 < -DI 29.0"
+        "detail": "ADX 27.5 > 25, +DI 25.2 < -DI 27.0"
       },
       "roc126": {
-        "value": true,
-        "detail": "ROC126 0.3% > 0"
+        "value": false,
+        "detail": "ROC126 nan% < 0"
       }
     },
-    "days_at_confirmed": 10,
-    "days_at_pending": 1,
-    "pending_change": {
-      "pending_score": 1,
-      "pending_alloc": 0.33,
-      "days_counted": 1,
-      "days_remaining": 2
-    }
+    "days_at_confirmed": 11,
+    "days_at_pending": 0,
+    "pending_change": null
   },
   "portfolio": {
     "tickers": [
@@ -50,15 +45,15 @@
   "watch": [
     {
       "icon": "below",
-      "text": "SPY is 0.1% below EMA200 \u2014 needs to cross above for +1 point"
+      "text": "SPY is nan% below EMA200 \u2014 needs to cross above for +1 point"
     },
     {
       "icon": "warning",
-      "text": "ADX at 29.3 (above 25), but +DI < -DI"
+      "text": "ADX at 27.5 (above 25), but +DI < -DI"
     },
     {
-      "icon": "above",
-      "text": "6-month momentum is positive (+0.3%)"
+      "icon": "below",
+      "text": "6-month momentum is negative (nan%) \u2014 watch for turn positive"
     }
   ],
   "action_required": "NONE"
