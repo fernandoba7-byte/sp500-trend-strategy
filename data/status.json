@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "signal": {
     "confirmed_allocation": 0.0,
     "allocation_label": "0% Equities / 100% SGOV",
@@ -12,14 +12,14 @@
       },
       "adx_di": {
         "value": false,
-        "detail": "ADX 26.3 > 25, +DI 24.2 < -DI 27.9"
+        "detail": "ADX 24.0 < 25, +DI 26.2 < -DI 26.6"
       },
       "roc126": {
         "value": false,
         "detail": "ROC126 nan% < 0"
       }
     },
-    "days_at_confirmed": 12,
+    "days_at_confirmed": 13,
     "days_at_pending": 0,
     "pending_change": null
   },
@@ -48,8 +48,8 @@
       "text": "SPY is nan% below EMA200 \u2014 needs to cross above for +1 point"
     },
     {
-      "icon": "warning",
-      "text": "ADX at 26.3 (above 25), but +DI < -DI"
+      "icon": "below",
+      "text": "ADX at 24.0 \u2014 needs 1.0 more to cross 25 threshold"
     },
     {
       "icon": "below",
