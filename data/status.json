@@ -1,27 +1,32 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "signal": {
     "confirmed_allocation": 0.66,
     "allocation_label": "66% Equities / 34% SGOV",
-    "raw_score": 2,
+    "raw_score": 0,
     "confirmed_score": 2,
     "sub_signals": {
       "ema200": {
-        "value": true,
-        "detail": "SPY 738.58 > EMA200 733.25"
+        "value": false,
+        "detail": "SPY nan < EMA200 nan"
       },
       "adx_di": {
         "value": false,
-        "detail": "ADX 22.8 < 25, +DI 29.5 > -DI 27.6"
+        "detail": "ADX 21.4 < 25, +DI 27.4 > -DI 25.7"
       },
       "roc126": {
-        "value": true,
-        "detail": "ROC126 0.2% > 0"
+        "value": false,
+        "detail": "ROC126 nan% < 0"
       }
     },
-    "days_at_confirmed": 1,
-    "days_at_pending": 0,
-    "pending_change": null
+    "days_at_confirmed": 2,
+    "days_at_pending": 1,
+    "pending_change": {
+      "pending_score": 0,
+      "pending_alloc": 0.0,
+      "days_counted": 1,
+      "days_remaining": 2
+    }
   },
   "portfolio": {
     "tickers": [
@@ -44,17 +49,17 @@
   },
   "watch": [
     {
-      "icon": "above",
-      "text": "SPY is 0.7% above EMA200 \u2014 buffer of $5.33"
+      "icon": "below",
+      "text": "SPY is nan% below EMA200 \u2014 needs to cross above for +1 point"
     },
     {
       "icon": "below",
-      "text": "ADX at 22.8 \u2014 needs 2.2 more to cross 25 threshold"
+      "text": "ADX at 21.4 \u2014 needs 3.6 more to cross 25 threshold"
     },
     {
-      "icon": "above",
-      "text": "6-month momentum is positive (+0.2%)"
+      "icon": "below",
+      "text": "6-month momentum is negative (nan%) \u2014 watch for turn positive"
     }
   ],
-  "action_required": "INCREASE_EQUITY"
+  "action_required": "NONE"
 }
