@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "signal": {
     "confirmed_allocation": 0.66,
     "allocation_label": "66% Equities / 34% SGOV",
@@ -12,14 +12,14 @@
       },
       "adx_di": {
         "value": false,
-        "detail": "ADX 21.4 < 25, +DI 27.4 > -DI 25.7"
+        "detail": "ADX 20.1 < 25, +DI 26.7 > -DI 25.1"
       },
       "roc126": {
         "value": false,
         "detail": "ROC126 nan% < 0"
       }
     },
-    "days_at_confirmed": 2,
+    "days_at_confirmed": 3,
     "days_at_pending": 1,
     "pending_change": {
       "pending_score": 0,
@@ -54,7 +54,7 @@
     },
     {
       "icon": "below",
-      "text": "ADX at 21.4 \u2014 needs 3.6 more to cross 25 threshold"
+      "text": "ADX at 20.1 \u2014 needs 4.9 more to cross 25 threshold"
     },
     {
       "icon": "below",
