@@ -8,15 +8,15 @@
     "sub_signals": {
       "ema200": {
         "value": false,
-        "detail": "SPY nan < EMA200 nan"
+        "detail": "SPY 723.41 < EMA200 734.29"
       },
       "adx_di": {
         "value": false,
-        "detail": "ADX 19.3 < 25, +DI 24.9 < -DI 28.1"
+        "detail": "ADX 19.9 < 25, +DI 24.9 < -DI 33.5"
       },
       "roc126": {
         "value": false,
-        "detail": "ROC126 nan% < 0"
+        "detail": "ROC126 -2.3% < 0"
       }
     },
     "days_at_confirmed": 4,
@@ -50,15 +50,15 @@
   "watch": [
     {
       "icon": "below",
-      "text": "SPY is nan% below EMA200 \u2014 needs to cross above for +1 point"
+      "text": "SPY is 1.5% below EMA200 \u2014 needs to cross above for +1 point"
     },
     {
       "icon": "below",
-      "text": "ADX at 19.3 \u2014 needs 5.7 more to cross 25 threshold"
+      "text": "ADX at 19.9 \u2014 needs 5.1 more to cross 25 threshold"
     },
     {
       "icon": "below",
-      "text": "6-month momentum is negative (nan%) \u2014 watch for turn positive"
+      "text": "6-month momentum is negative (-2.3%) \u2014 watch for turn positive"
     }
   ],
   "action_required": "NONE"

@@ -8,15 +8,15 @@
     "sub_signals": {
       "ema200": {
         "value": false,
-        "detail": "SPY nan < EMA200 nan"
+        "detail": "SPY 723.41 < EMA200 734.29"
       },
       "adx_di": {
         "value": false,
-        "detail": "ADX 19.3 < 25, +DI 24.9 < -DI 28.1"
+        "detail": "ADX 19.9 < 25, +DI 24.9 < -DI 33.5"
       },
       "roc126": {
         "value": false,
-        "detail": "ROC126 nan% < 0"
+        "detail": "ROC126 -2.3% < 0"
       }
     },
     "days_at_confirmed": 4,
@@ -50,15 +50,15 @@
   "watch": [
     {
       "icon": "below",
-      "text": "SPY is nan% below EMA200 \u2014 needs to cross above for +1 point"
+      "text": "SPY is 1.5% below EMA200 \u2014 needs to cross above for +1 point"
     },
     {
       "icon": "below",
-      "text": "ADX at 19.3 \u2014 needs 5.7 more to cross 25 threshold"
+      "text": "ADX at 19.9 \u2014 needs 5.1 more to cross 25 threshold"
     },
     {
       "icon": "below",
-      "text": "6-month momentum is negative (nan%) \u2014 watch for turn positive"
+      "text": "6-month momentum is negative (-2.3%) \u2014 watch for turn positive"
     }
   ],
   "action_required": "NONE",
@@ -244,7 +244,7 @@
       "spy_close": 685.13,
       "ema200": 627.99,
       "adx": 11.4,
-      "plus_di": 24.8,
+      "plus_di": 24.9,
       "minus_di": 24.2,
       "roc126": 9.36,
       "raw_score": 2,
@@ -1132,7 +1132,7 @@
     },
     {
       "date": "2026-05-21",
-      "spy_close": 736.57,
+      "spy_close": 736.58,
       "ema200": 670.07,
       "adx": 25.8,
       "plus_di": 34.3,
@@ -2365,7 +2365,7 @@
     {
       "date": "2026-10-30",
       "spy_close": 753.26,
-      "ema200": 723.62,
+      "ema200": 723.63,
       "adx": 15.0,
       "plus_di": 18.0,
       "minus_di": 37.1,
@@ -2826,12 +2826,12 @@
     },
     {
       "date": "2026-12-31",
-      "spy_close": NaN,
-      "ema200": NaN,
-      "adx": 19.3,
+      "spy_close": 723.41,
+      "ema200": 734.29,
+      "adx": 19.9,
       "plus_di": 24.9,
-      "minus_di": 28.1,
-      "roc126": null,
+      "minus_di": 33.5,
+      "roc126": -2.31,
       "raw_score": 0,
       "confirmed_alloc": 0.66
     }
